@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Navy Header -->
+    <color name="navy_dark">#1a1a2e</color>
+    <color name="navy_light">#16213e</color>
+    
+    <!-- Backgrounds -->
+    <color name="bg_light">#f6f7fb</color>
+    <color name="bg_white">#ffffff</color>
+    <color name="bg_card">#ffffff</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1e293b</color>
+    <color name="text_secondary">#64748b</color>
+    <color name="text_muted">#94a3b8</color>
+    <color name="text_light">#e2e8f0</color>
+    
+    <!-- Borders -->
+    <color name="border_light">#e2e8f0</color>
+    <color name="border_card">#e8ecf4</color>
+    
+    <!-- Priority Tags -->
+    <color name="tag_urgent_bg">#fef2f2</color>
+    <color name="tag_urgent_text">#b91c1c</color>
+    <color name="tag_high_bg">#fff1ee</color>
+    <color name="tag_high_text">#9a3412</color>
+    <color name="tag_medium_bg">#fffbeb</color>
+    <color name="tag_medium_text">#b45309</color>
+    <color name="tag_low_bg">#eff6ff</color>
+    <color name="tag_low_text">#1d4ed8</color>
+    
+    <!-- Category Tags -->
+    <color name="tag_it_bg">#eef2ff</color>
+    <color name="tag_it_text">#3730a3</color>
+    <color name="tag_library_bg">#ecfdf5</color>
+    <color name="tag_library_text">#065f46</color>
+    <color name="tag_accounts_bg">#fef3c7</color>
+    <color name="tag_accounts_text">#92400e</color>
+    <color name="tag_hostel_bg">#fce7f3</color>
+    <color name="tag_hostel_text">#9d174d</color>
+    <color name="tag_transport_bg">#eff6ff</color>
+    <color name="tag_transport_text">#1d4ed8</color>
+    <color name="tag_exam_bg">#fffbeb</color>
+    <color name="tag_exam_text">#b45309</color>
+    <color name="tag_cafeteria_bg">#fffbeb</color>
+    <color name="tag_cafeteria_text">#b45309</color>
+    <color name="tag_admin_bg">#f1f5f9</color>
+    <color name="tag_admin_text">#475569</color>
+    
+    <!-- Status Tags -->
+    <color name="tag_resolved_bg">#ecfdf5</color>
+    <color name="tag_resolved_text">#065f46</color>
+    <color name="tag_pending_bg">#f1f5f9</color>
+    <color name="tag_pending_text">#475569</color>
+    
+    <!-- Accent -->
+    <color name="accent_blue">#4a6fa5</color>
+    <color name="success_green">#16a34a</color>
+    
+    <!-- Aliases for theme -->
+    <color name="colorPrimary">@color/navy_dark</color>
+    <color name="colorPrimaryDark">#0f3460</color>
+    <color name="colorAccent">@color/accent_blue</color>
+
+    <!-- Priority colors for old XML layouts -->
+    <color name="priorityUrgent">#B23A3A</color>
+    <color name="priorityHigh">#C46A2B</color>
+    <color name="priorityMedium">#B79C2A</color>
+    <color name="priorityLow">#6FAF9A</color>
+
+    <!-- Backwards compatibility for old XML layouts -->
+    <color name="neonCyan">#00F5FF</color>
+    <color name="neonBlue">#2979FF</color>
+    <color name="buttonPressed">#1565C0</color>
+    <color name="aqua">#00E5FF</color>
+    <color name="accentGold">#D4AF37</color>
+    <color name="rippleWarm">#33D4AF37</color>
+    <color name="surfaceBackground">@color/bg_light</color>
+    <color name="surfaceCard">@color/bg_white</color>
+    <color name="panelStroke">@color/border_light</color>
+    <color name="textPrimary">@color/text_primary</color>
+    <color name="textSecondary">@color/text_secondary</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
